@@ -1,0 +1,144 @@
+05-03-2026 21:56:47-log: Cannot access game frame or container.
+05-03-2026 21:56:47-debug: asset-db:require-engine-code (619ms)
+05-03-2026 21:56:47-log: meshopt wasm decoder initialized
+05-03-2026 21:56:47-log: [bullet]:bullet wasm lib loaded.
+05-03-2026 21:56:47-log: [box2d]:box2d wasm lib loaded.
+05-03-2026 21:56:47-log: Cocos Creator v3.8.7
+05-03-2026 21:56:47-log: Using legacy pipeline
+05-03-2026 21:56:47-debug: [Assets Memory track]: asset-db:worker-init: initEngine start:28.84MB, end 79.87MB, increase: 51.03MB
+05-03-2026 21:56:47-log: Forward render pipeline initialized.
+05-03-2026 21:56:49-debug: [Assets Memory track]: asset-db:worker-init: initPlugin start:79.95MB, end 274.57MB, increase: 194.62MB
+05-03-2026 21:56:49-debug: run package(vivo-mini-game) handler(enable) start
+05-03-2026 21:56:49-debug: run package(web-mobile) handler(enable) start
+05-03-2026 21:56:49-debug: run package(vivo-mini-game) handler(enable) success!
+05-03-2026 21:56:49-debug: run package(wechatgame) handler(enable) start
+05-03-2026 21:56:49-debug: run package(wechatgame) handler(enable) success!
+05-03-2026 21:56:49-debug: run package(wechatprogram) handler(enable) start
+05-03-2026 21:56:49-debug: run package(wechatprogram) handler(enable) success!
+05-03-2026 21:56:49-debug: run package(windows) handler(enable) start
+05-03-2026 21:56:49-debug: run package(windows) handler(enable) success!
+05-03-2026 21:56:49-debug: run package(xiaomi-quick-game) handler(enable) start
+05-03-2026 21:56:49-debug: run package(xiaomi-quick-game) handler(enable) success!
+05-03-2026 21:56:49-debug: run package(cocos-service) handler(enable) start
+05-03-2026 21:56:49-debug: run package(im-plugin) handler(enable) success!
+05-03-2026 21:56:49-debug: run package(cocos-service) handler(enable) success!
+05-03-2026 21:56:49-debug: run package(im-plugin) handler(enable) start
+05-03-2026 21:56:49-debug: run package(cocos-mcp-server) handler(enable) start
+05-03-2026 21:56:49-debug: run package(web-desktop) handler(enable) success!
+05-03-2026 21:56:49-debug: run package(placeholder) handler(enable) start
+05-03-2026 21:56:49-debug: run package(web-desktop) handler(enable) start
+05-03-2026 21:56:49-debug: run package(placeholder) handler(enable) success!
+05-03-2026 21:56:49-debug: run package(web-mobile) handler(enable) success!
+05-03-2026 21:56:49-debug: run package(cocos-mcp-server) handler(enable) success!
+05-03-2026 21:56:49-debug: asset-db:worker-init: initPlugin (1413ms)
+05-03-2026 21:56:49-debug: [Assets Memory track]: asset-db:worker-init start:28.83MB, end 275.49MB, increase: 246.66MB
+05-03-2026 21:56:49-debug: Run asset db hook engine-extends:beforePreStart ...
+05-03-2026 21:56:49-debug: Preimport db  success
+05-03-2026 21:56:49-debug: Preimport db  success
+05-03-2026 21:56:49-debug: Run asset db hook programming:beforePreStart ...
+05-03-2026 21:56:49-debug: starting packer-driver...
+05-03-2026 21:56:49-debug: Run asset db hook engine-extends:beforePreStart success!
+05-03-2026 21:56:49-debug: Run asset db hook programming:afterPreStart ...
+05-03-2026 21:56:49-debug: Run asset db hook programming:beforePreStart success!
+05-03-2026 21:56:49-debug: asset-db:worker-init (2137ms)
+05-03-2026 21:56:49-debug: asset-db-hook-programming-beforePreStart (30ms)
+05-03-2026 21:56:49-debug: asset-db-hook-engine-extends-beforePreStart (30ms)
+05-03-2026 21:56:49-debug: initialize scripting environment...
+05-03-2026 21:56:49-debug: [[Executor]] prepare before lock
+05-03-2026 21:56:49-debug: Set detail map pack:///resolution-detail-map.json: {}
+05-03-2026 21:56:49-debug: [[Executor]] prepare after unlock
+05-03-2026 21:56:49-debug: Run asset db hook programming:afterPreStart success!
+05-03-2026 21:56:49-debug: Run asset db hook engine-extends:afterPreStart ...
+05-03-2026 21:56:49-debug: Run asset db hook engine-extends:afterPreStart success!
+05-03-2026 21:56:49-debug: Start up the 'internal' database...
+05-03-2026 21:56:49-debug: asset-db-hook-programming-afterPreStart (209ms)
+05-03-2026 21:56:49-debug: asset-db:worker-effect-data-processing (72ms)
+05-03-2026 21:56:49-debug: asset-db-hook-engine-extends-afterPreStart (73ms)
+05-03-2026 21:56:49-debug: Run asset db hook engine-extends:afterStartDB ...
+05-03-2026 21:56:49-debug: recompile effect.bin success
+05-03-2026 21:56:49-debug: Run asset db hook engine-extends:afterStartDB success!
+05-03-2026 21:56:49-debug: Start up the 'assets' database...
+05-03-2026 21:56:49-debug: asset-db:worker-effect-data-processing (219ms)
+05-03-2026 21:56:49-debug: asset-db-hook-engine-extends-afterStartDB (219ms)
+05-03-2026 21:56:49-debug: %cImport%c: /Users/swarnav/InteractiveAd/assets/scenes/GameScene.scenebackground: #aaff85; color: #000;color: #000;
+05-03-2026 21:56:49-debug: Run asset db hook engine-extends:afterStartDB ...
+05-03-2026 21:56:49-debug: recompile effect.bin success
+05-03-2026 21:56:49-debug: lazy register asset handler directory
+05-03-2026 21:56:49-debug: lazy register asset handler text
+05-03-2026 21:56:49-debug: lazy register asset handler json
+05-03-2026 21:56:49-debug: lazy register asset handler spine-data
+05-03-2026 21:56:49-debug: lazy register asset handler dragonbones
+05-03-2026 21:56:49-debug: lazy register asset handler dragonbones-atlas
+05-03-2026 21:56:49-debug: lazy register asset handler terrain
+05-03-2026 21:56:49-debug: lazy register asset handler javascript
+05-03-2026 21:56:49-debug: lazy register asset handler typescript
+05-03-2026 21:56:49-debug: lazy register asset handler scene
+05-03-2026 21:56:49-debug: lazy register asset handler prefab
+05-03-2026 21:56:49-debug: lazy register asset handler sprite-frame
+05-03-2026 21:56:49-debug: [Assets Memory track]: asset-db:worker-init: startup start:275.38MB, end 305.44MB, increase: 30.06MB
+05-03-2026 21:56:49-debug: lazy register asset handler tiled-map
+05-03-2026 21:56:49-debug: lazy register asset handler buffer
+05-03-2026 21:56:49-debug: lazy register asset handler image
+05-03-2026 21:56:49-debug: lazy register asset handler sign-image
+05-03-2026 21:56:49-debug: lazy register asset handler alpha-image
+05-03-2026 21:56:49-debug: lazy register asset handler texture
+05-03-2026 21:56:49-debug: lazy register asset handler texture-cube
+05-03-2026 21:56:49-debug: lazy register asset handler erp-texture-cube
+05-03-2026 21:56:49-debug: lazy register asset handler render-texture
+05-03-2026 21:56:49-debug: lazy register asset handler texture-cube-face
+05-03-2026 21:56:49-debug: lazy register asset handler rt-sprite-frame
+05-03-2026 21:56:49-debug: lazy register asset handler gltf-mesh
+05-03-2026 21:56:49-debug: lazy register asset handler gltf-animation
+05-03-2026 21:56:49-debug: lazy register asset handler gltf-skeleton
+05-03-2026 21:56:49-debug: lazy register asset handler gltf-material
+05-03-2026 21:56:49-debug: lazy register asset handler gltf-scene
+05-03-2026 21:56:49-debug: lazy register asset handler gltf-embeded-image
+05-03-2026 21:56:49-debug: lazy register asset handler fbx
+05-03-2026 21:56:49-debug: lazy register asset handler material
+05-03-2026 21:56:49-debug: lazy register asset handler physics-material
+05-03-2026 21:56:49-debug: lazy register asset handler effect
+05-03-2026 21:56:49-debug: lazy register asset handler effect-header
+05-03-2026 21:56:49-debug: lazy register asset handler audio-clip
+05-03-2026 21:56:49-debug: lazy register asset handler animation-clip
+05-03-2026 21:56:49-debug: lazy register asset handler animation-graph
+05-03-2026 21:56:49-debug: lazy register asset handler animation-graph-variant
+05-03-2026 21:56:49-debug: lazy register asset handler animation-mask
+05-03-2026 21:56:49-debug: lazy register asset handler ttf-font
+05-03-2026 21:56:49-debug: lazy register asset handler bitmap-font
+05-03-2026 21:56:49-debug: lazy register asset handler particle
+05-03-2026 21:56:49-debug: lazy register asset handler sprite-atlas
+05-03-2026 21:56:49-debug: lazy register asset handler auto-atlas
+05-03-2026 21:56:49-debug: lazy register asset handler label-atlas
+05-03-2026 21:56:49-debug: lazy register asset handler render-pipeline
+05-03-2026 21:56:49-debug: lazy register asset handler render-stage
+05-03-2026 21:56:49-debug: lazy register asset handler *
+05-03-2026 21:56:49-debug: lazy register asset handler render-flow
+05-03-2026 21:56:49-debug: lazy register asset handler instantiation-mesh
+05-03-2026 21:56:49-debug: lazy register asset handler instantiation-skeleton
+05-03-2026 21:56:49-debug: lazy register asset handler instantiation-animation
+05-03-2026 21:56:49-debug: Run asset db hook engine-extends:afterStartDB success!
+05-03-2026 21:56:49-debug: lazy register asset handler gltf
+05-03-2026 21:56:49-debug: lazy register asset handler instantiation-material
+05-03-2026 21:56:49-debug: lazy register asset handler video-clip
+05-03-2026 21:56:49-debug: asset-db:worker-effect-data-processing (191ms)
+05-03-2026 21:56:49-debug: asset-db:start-database (908ms)
+05-03-2026 21:56:49-debug: asset-db:ready (4832ms)
+05-03-2026 21:56:49-debug: init worker message success
+05-03-2026 21:56:49-debug: asset-db-hook-engine-extends-afterStartDB (191ms)
+05-03-2026 21:56:49-debug: programming:execute-script (1ms)
+05-03-2026 21:56:50-debug: [Build Memory track]: builder:worker-init start:301.40MB, end 314.63MB, increase: 13.24MB
+05-03-2026 21:56:50-debug: builder:worker-init (300ms)
+05-03-2026 21:57:38-debug: refresh db internal success
+05-03-2026 21:57:38-debug: refresh db assets success
+05-03-2026 21:57:38-debug: Run asset db hook engine-extends:afterRefresh ...
+05-03-2026 21:57:38-debug: Run asset db hook engine-extends:afterRefresh success!
+05-03-2026 21:57:38-debug: asset-db:refresh-all-database (33ms)
+05-03-2026 21:57:38-debug: asset-db:worker-effect-data-processing (1ms)
+05-03-2026 21:57:38-debug: asset-db-hook-engine-extends-afterRefresh (1ms)
+05-03-2026 21:57:55-debug: refresh db internal success
+05-03-2026 21:57:55-debug: refresh db assets success
+05-03-2026 21:57:55-debug: Run asset db hook engine-extends:afterRefresh success!
+05-03-2026 21:57:55-debug: Run asset db hook engine-extends:afterRefresh ...
+05-03-2026 21:57:55-debug: asset-db:refresh-all-database (42ms)
+05-03-2026 21:57:55-debug: asset-db:worker-effect-data-processing (2ms)
+05-03-2026 21:57:55-debug: asset-db-hook-engine-extends-afterRefresh (2ms)

@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.14",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "8323129a-9adf-4e3b-8703-9bfa8b1b17e4",
+  "files": [],
+  "subMetas": {
+    "3d6e9": {
+      "importer": "gltf-mesh",
+      "uuid": "8323129a-9adf-4e3b-8703-9bfa8b1b17e4@3d6e9",
+      "displayName": "",
+      "id": "3d6e9",
+      "name": "circle_1.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1200
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0b7b5": {
+      "importer": "gltf-material",
+      "uuid": "8323129a-9adf-4e3b-8703-9bfa8b1b17e4@0b7b5",
+      "displayName": "",
+      "id": "0b7b5",
+      "name": "phong1.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6a80f": {
+      "importer": "gltf-scene",
+      "uuid": "8323129a-9adf-4e3b-8703-9bfa8b1b17e4@6a80f",
+      "displayName": "",
+      "id": "6a80f",
+      "name": "Shelf_Circle_2.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "8323129a-9adf-4e3b-8703-9bfa8b1b17e4@3d6e9"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "8323129a-9adf-4e3b-8703-9bfa8b1b17e4@0b7b5"
+      ],
+      "scenes": [
+        "8323129a-9adf-4e3b-8703-9bfa8b1b17e4@6a80f"
+      ]
+    }
+  }
+}

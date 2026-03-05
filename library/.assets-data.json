@@ -1,0 +1,230 @@
+{
+  "f6ff0990-decb-49bb-868f-e9895ebdcebf": {
+    "url": "db://assets/models/Shelf_Base.fbx",
+    "value": {},
+    "versionCode": 3
+  },
+  "35b69a27-544b-4810-b02b-44b093d47d76": {
+    "url": "db://assets/models/Shelf_Circle.fbx",
+    "value": {},
+    "versionCode": 3
+  },
+  "8323129a-9adf-4e3b-8703-9bfa8b1b17e4": {
+    "url": "db://assets/models/Shelf_Circle_2.fbx",
+    "value": {},
+    "versionCode": 3
+  },
+  "2b8dfe00-76f2-4e1c-9e5a-8b4445b656eb": {
+    "url": "db://assets/models",
+    "value": {},
+    "versionCode": 1
+  },
+  "7b99633b-1b21-49b7-acee-35ea1c2de6b8": {
+    "url": "db://assets/textures2D",
+    "value": {},
+    "versionCode": 1
+  },
+  "367d0bbf-1734-45e2-ba82-ff4498a400b0": {
+    "url": "db://assets/models/hexa_03.fbx",
+    "value": {},
+    "versionCode": 3
+  },
+  "ebccc7cb-6bfc-44ed-9ed3-c128ff27f450": {
+    "url": "db://assets/textures2D/shadow_01.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "ebccc7cb-6bfc-44ed-9ed3-c128ff27f450@6c48a": {
+    "url": "db://assets/textures2D/shadow_01.png@6c48a",
+    "value": {
+      "depends": [
+        "ebccc7cb-6bfc-44ed-9ed3-c128ff27f450"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0b998f66-58a9-4ea2-af8c-4983906b2592": {
+    "url": "db://assets/textures2D/shadow_02.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "0b998f66-58a9-4ea2-af8c-4983906b2592@6c48a": {
+    "url": "db://assets/textures2D/shadow_02.png@6c48a",
+    "value": {
+      "depends": [
+        "0b998f66-58a9-4ea2-af8c-4983906b2592"
+      ]
+    },
+    "versionCode": 1
+  },
+  "cd48ce44-6f00-4646-ab75-2229454b74a5": {
+    "url": "db://assets/textures2D/wood.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "cd48ce44-6f00-4646-ab75-2229454b74a5@6c48a": {
+    "url": "db://assets/textures2D/wood.png@6c48a",
+    "value": {
+      "depends": [
+        "cd48ce44-6f00-4646-ab75-2229454b74a5"
+      ]
+    },
+    "versionCode": 1
+  },
+  "f6ff0990-decb-49bb-868f-e9895ebdcebf@18468": {
+    "url": "db://assets/models/Shelf_Base.fbx@18468",
+    "value": {
+      "depends": [
+        "f6ff0990-decb-49bb-868f-e9895ebdcebf@0b7b5",
+        "f6ff0990-decb-49bb-868f-e9895ebdcebf@ef451"
+      ]
+    },
+    "versionCode": 1
+  },
+  "f6ff0990-decb-49bb-868f-e9895ebdcebf@ef451": {
+    "url": "db://assets/models/Shelf_Base.fbx@ef451",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "f6ff0990-decb-49bb-868f-e9895ebdcebf@0b7b5": {
+    "url": "db://assets/models/Shelf_Base.fbx@0b7b5",
+    "value": {
+      "depends": [
+        "f648964e-8d32-41fc-9ac9-7a1e714dd17b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "35b69a27-544b-4810-b02b-44b093d47d76@141fe": {
+    "url": "db://assets/models/Shelf_Circle.fbx@141fe",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "367d0bbf-1734-45e2-ba82-ff4498a400b0@44b97": {
+    "url": "db://assets/models/hexa_03.fbx@44b97",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "35b69a27-544b-4810-b02b-44b093d47d76@0b7b5": {
+    "url": "db://assets/models/Shelf_Circle.fbx@0b7b5",
+    "value": {
+      "depends": [
+        "f648964e-8d32-41fc-9ac9-7a1e714dd17b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8323129a-9adf-4e3b-8703-9bfa8b1b17e4@3d6e9": {
+    "url": "db://assets/models/Shelf_Circle_2.fbx@3d6e9",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "367d0bbf-1734-45e2-ba82-ff4498a400b0@d28ec": {
+    "url": "db://assets/models/hexa_03.fbx@d28ec",
+    "value": {
+      "depends": [
+        "f648964e-8d32-41fc-9ac9-7a1e714dd17b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "35b69a27-544b-4810-b02b-44b093d47d76@ec366": {
+    "url": "db://assets/models/Shelf_Circle.fbx@ec366",
+    "value": {
+      "depends": [
+        "35b69a27-544b-4810-b02b-44b093d47d76@0b7b5",
+        "35b69a27-544b-4810-b02b-44b093d47d76@141fe"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8323129a-9adf-4e3b-8703-9bfa8b1b17e4@0b7b5": {
+    "url": "db://assets/models/Shelf_Circle_2.fbx@0b7b5",
+    "value": {
+      "depends": [
+        "f648964e-8d32-41fc-9ac9-7a1e714dd17b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "367d0bbf-1734-45e2-ba82-ff4498a400b0@0c951": {
+    "url": "db://assets/models/hexa_03.fbx@0c951",
+    "value": {
+      "depends": [
+        "367d0bbf-1734-45e2-ba82-ff4498a400b0@d28ec",
+        "367d0bbf-1734-45e2-ba82-ff4498a400b0@44b97"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8323129a-9adf-4e3b-8703-9bfa8b1b17e4@6a80f": {
+    "url": "db://assets/models/Shelf_Circle_2.fbx@6a80f",
+    "value": {
+      "depends": [
+        "8323129a-9adf-4e3b-8703-9bfa8b1b17e4@0b7b5",
+        "8323129a-9adf-4e3b-8703-9bfa8b1b17e4@3d6e9"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d08d3453-7979-406d-9b7c-1bbe90b7ef53": {
+    "url": "db://assets/scenes",
+    "value": {},
+    "versionCode": 1
+  },
+  "8a2d94cb-a9ae-4cc9-bfab-536262142f15": {
+    "url": "db://assets/scripts",
+    "value": {},
+    "versionCode": 1
+  },
+  "b7b2a45f-3d62-4969-b338-4d77001dc232": {
+    "url": "db://assets/scenes/GameScene.scene",
+    "value": {
+      "depends": [
+        "b7b2a45f-3d62-4969-b338-4d77001dc232",
+        "f6ff0990-decb-49bb-868f-e9895ebdcebf@18468",
+        "35b69a27-544b-4810-b02b-44b093d47d76@ec366",
+        "cd48ce44-6f00-4646-ab75-2229454b74a5@f9941",
+        "d032ac98-05e1-4090-88bb-eb640dcb5fc1@b47c0",
+        "6f01cf7f-81bf-4a7e-bd5d-0afc19696480@b47c0"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8"
+      ]
+    },
+    "versionCode": 1
+  },
+  "cd48ce44-6f00-4646-ab75-2229454b74a5@f9941": {
+    "url": "db://assets/textures2D/wood.png@f9941",
+    "value": {
+      "depends": [
+        "cd48ce44-6f00-4646-ab75-2229454b74a5@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3f945735-0312-4c10-bf4f-d709bf023e59": {
+    "url": "db://assets/scene.scene",
+    "value": {},
+    "versionCode": 1
+  },
+  "ed9f73a5-d8ab-43dd-825b-4cb780283d37": {
+    "url": "db://assets/scripts/RackBuilder.ts",
+    "value": {},
+    "versionCode": 1
+  }
+}

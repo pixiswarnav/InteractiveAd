@@ -1,0 +1,192 @@
+{
+  "__version__": "1.0.3",
+  "builder": {},
+  "gizmos-infos": {
+    "is2D": false,
+    "is3DIcon": false,
+    "iconSize": 2,
+    "gridVisible": true,
+    "originAxis2D": {
+      "x_visible": true,
+      "y_visible": true,
+      "z_visible": false
+    },
+    "originAxis3D": {
+      "x_visible": true,
+      "y_visible": false,
+      "z_visible": true
+    },
+    "gridColor": [
+      166,
+      166,
+      166,
+      255
+    ],
+    "transformToolName": "position",
+    "pivot": "pivot",
+    "coordinate": "local",
+    "toolsVisibility3d": true
+  },
+  "snap-configs": {
+    "position": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "rotation": 1,
+    "scale": 1,
+    "isPositionSnapEnabled": false,
+    "isRotationSnapEnabled": false,
+    "isScaleSnapEnabled": false
+  },
+  "rect-snap-configs": {
+    "enableSnapping": true,
+    "snapThreshold": 4
+  },
+  "float-window": {
+    "position": {
+      "cc": {
+        "Camera": {
+          "dock": false,
+          "top": null,
+          "bottom": 10,
+          "left": null,
+          "right": 10
+        }
+      }
+    }
+  },
+  "camera-infos": {
+    "a3102ccd-0d95-40ca-95a0-056f1fbb5cad": {
+      "position": {
+        "x": 13.511091059155717,
+        "y": 13.511091059155717,
+        "z": 13.511091059155717
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1508,
+        "height": 1062
+      },
+      "scale": 1
+    },
+    "3f945735-0312-4c10-bf4f-d709bf023e59": {
+      "position": {
+        "x": 2882.3660926210073,
+        "y": 2882.366092621007,
+        "z": 2882.3660926210064
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1508,
+        "height": 1062
+      },
+      "scale": 1
+    },
+    "0579159b-3de5-453f-b072-6e4b9249cb26": {
+      "position": {
+        "x": 13.511091059155717,
+        "y": 13.511091059155717,
+        "z": 13.511091059155717
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1508,
+        "height": 1062
+      },
+      "scale": 1
+    },
+    "b7b2a45f-3d62-4969-b338-4d77001dc232": {
+      "position": {
+        "x": -396.99259824764886,
+        "y": 205.7220640412106,
+        "z": 600.1782403895012
+      },
+      "rotation": {
+        "x": -0.11195972341438552,
+        "y": -0.0724349285021628,
+        "z": -0.008133815043331216,
+        "w": 0.9910358432058356
+      },
+      "viewCenter": {
+        "x": -381.428,
+        "y": 181.226,
+        "z": 494.28
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1508,
+        "height": 1062
+      },
+      "scale": 1
+    }
+  },
+  "camera-uuids": [
+    "a3102ccd-0d95-40ca-95a0-056f1fbb5cad",
+    "3f945735-0312-4c10-bf4f-d709bf023e59",
+    "0579159b-3de5-453f-b072-6e4b9249cb26",
+    "b7b2a45f-3d62-4969-b338-4d77001dc232"
+  ],
+  "camera": {
+    "color": [
+      48,
+      48,
+      48,
+      255
+    ],
+    "fov": 45,
+    "far": 10000,
+    "near": 0.01,
+    "wheelSpeed": 0.01,
+    "wanderSpeed": 55.23,
+    "enableAcceleration": true,
+    "size": "__default_design__",
+    "far2D": 10000,
+    "near2D": 1,
+    "wheelSpeed2D": 6,
+    "iso": 0,
+    "aperture": 19,
+    "shutter": 7
+  },
+  "scene_view": {
+    "isSceneLightOn": true,
+    "output_device": "__default_design__"
+  }
+}

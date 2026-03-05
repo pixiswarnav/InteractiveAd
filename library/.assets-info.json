@@ -1,0 +1,90 @@
+{
+  "version": "1.0.1",
+  "map": {
+    "models.meta": {
+      "time": 1772251663174.1023
+    },
+    "textures2D.meta": {
+      "time": 1772251663174.253
+    },
+    "models/Shelf_Base.fbx.meta": {
+      "time": 1772210651949.773
+    },
+    "models/Shelf_Circle.fbx.meta": {
+      "time": 1772210651963.2607
+    },
+    "models/hexa_03.fbx.meta": {
+      "time": 1772210651962.3481
+    },
+    "textures2D/shadow_01.png.meta": {
+      "time": 1772210757128.0396
+    },
+    "textures2D/shadow_02.png.meta": {
+      "time": 1772210757122.0122
+    },
+    "models": {
+      "time": 1772253532961.5005,
+      "uuid": "2b8dfe00-76f2-4e1c-9e5a-8b4445b656eb"
+    },
+    "textures2D": {
+      "time": 1772251920756.18,
+      "uuid": "7b99633b-1b21-49b7-acee-35ea1c2de6b8"
+    },
+    "textures2D/shadow_01.png": {
+      "time": 1744351638000,
+      "uuid": "ebccc7cb-6bfc-44ed-9ed3-c128ff27f450"
+    },
+    "textures2D/shadow_02.png": {
+      "time": 1744191104000,
+      "uuid": "0b998f66-58a9-4ea2-af8c-4983906b2592"
+    },
+    "models/Shelf_Base.fbx": {
+      "time": 1744355360000,
+      "uuid": "f6ff0990-decb-49bb-868f-e9895ebdcebf"
+    },
+    "models/Shelf_Circle.fbx": {
+      "time": 1744355444000,
+      "uuid": "35b69a27-544b-4810-b02b-44b093d47d76"
+    },
+    "models/hexa_03.fbx": {
+      "time": 1744018888000,
+      "uuid": "367d0bbf-1734-45e2-ba82-ff4498a400b0"
+    },
+    "scenes.meta": {
+      "time": 1772251729532.558
+    },
+    "scenes": {
+      "time": 1772252030780.3965,
+      "uuid": "d08d3453-7979-406d-9b7c-1bbe90b7ef53"
+    },
+    "scripts.meta": {
+      "time": 1772251752123.054
+    },
+    "scripts": {
+      "time": 1772521549330.392,
+      "uuid": "8a2d94cb-a9ae-4cc9-bfab-536262142f15"
+    },
+    "textures2D/wood.png.meta": {
+      "time": 1772252595879.6533
+    },
+    "textures2D/wood.png": {
+      "time": 1744710614000,
+      "uuid": "cd48ce44-6f00-4646-ab75-2229454b74a5"
+    },
+    "scenes/GameScene.scene.meta": {
+      "time": 1772252030784.665
+    },
+    "scenes/GameScene.scene": {
+      "time": 1772648376522.8616,
+      "uuid": "b7b2a45f-3d62-4969-b338-4d77001dc232"
+    },
+    "models/Shelf_Circle_2.fbx.meta": {
+      "time": 1772253532984.021
+    },
+    "models/Shelf_Circle_2.fbx": {
+      "time": 1744633394000,
+      "uuid": "8323129a-9adf-4e3b-8703-9bfa8b1b17e4"
+    }
+  },
+  "missing": {}
+}

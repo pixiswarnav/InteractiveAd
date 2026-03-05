@@ -1,0 +1,19 @@
+{
+    "version": "1.0.1",
+    "data": {
+        "paths": [
+            "models",
+            "scenes",
+            "scripts",
+            "textures2D",
+            "models/Shelf_Base.fbx",
+            "models/Shelf_Circle.fbx",
+            "models/Shelf_Circle_2.fbx",
+            "models/hexa_03.fbx",
+            "scenes/GameScene.scene",
+            "textures2D/shadow_01.png",
+            "textures2D/shadow_02.png",
+            "textures2D/wood.png"
+        ]
+    }
+}

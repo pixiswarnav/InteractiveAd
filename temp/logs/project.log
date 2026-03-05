@@ -1,0 +1,41 @@
+3-5-2026 21:56:44 - log: Load engine in /Applications/Cocos/Creator/3.8.7/CocosCreator.app/Contents/Resources/resources/3d/engine
+3-5-2026 21:56:44 - log: Register native engine in /Applications/Cocos/Creator/3.8.7/CocosCreator.app/Contents/Resources/resources/3d/engine/native
+3-5-2026 21:56:45 - log: Request namespace: device-list
+3-5-2026 21:56:48 - log: Cocos MCP Server extension loaded
+3-5-2026 21:56:48 - log: Console capture setup - implementation depends on Editor API availability
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for build-worker:ready (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for build-worker:closed (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for scene:ready (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for scene:close (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for scene:light-probe-edit-mode-changed (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for scene:light-probe-bounding-box-edit-mode-changed (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for asset-db:ready (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for asset-db:close (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for asset-db:asset-add (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for asset-db:asset-change (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for asset-db:asset-delete (simulated)
+3-5-2026 21:56:48 - log: [ToolManager] Initialized 157 tools from MCP server
+3-5-2026 21:56:48 - log: [MCPServer] Initializing tools...
+3-5-2026 21:56:48 - log: Console capture setup - implementation depends on Editor API availability
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for build-worker:ready (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for build-worker:closed (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for scene:ready (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for scene:close (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for scene:light-probe-edit-mode-changed (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for scene:light-probe-bounding-box-edit-mode-changed (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for asset-db:ready (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for asset-db:close (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for asset-db:asset-add (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for asset-db:asset-change (simulated)
+3-5-2026 21:56:48 - log: [BroadcastTools] Added listener for asset-db:asset-delete (simulated)
+3-5-2026 21:56:48 - log: [MCPServer] Tools initialized successfully
+3-5-2026 21:56:48 - log: [MCPServer] Updating enabled tools: 100 tools
+3-5-2026 21:56:48 - log: [MCPServer] Setup tools: 100 tools available
+3-5-2026 21:56:50 - log: [Scene] meshopt wasm decoder initialized
+3-5-2026 21:56:50 - log: [Scene] [bullet]:bullet wasm lib loaded.
+3-5-2026 21:56:50 - log: [Scene] [box2d]:box2d wasm lib loaded.
+3-5-2026 21:56:50 - log: [Scene] [PHYSICS]: using builtin.
+3-5-2026 21:56:50 - log: [Scene] Cocos Creator v3.8.7
+3-5-2026 21:56:50 - log: [Scene] Using custom pipeline: Builtin
+3-5-2026 21:56:50 - log: [Scene] [PHYSICS]: switch from builtin to bullet.
+3-5-2026 21:56:50 - log: [Scene] [PHYSICS2D]: switch from builtin to box2d.
